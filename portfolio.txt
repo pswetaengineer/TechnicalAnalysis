@@ -1,0 +1,9 @@
+# BDA400 Assignment 2 - sample portfolio
+# Yahoo Finance ticker symbols; one symbol per line.
+# Replace or add symbols to represent your own portfolio.
+VFV.TO
+XEQT.TO
+VEQT.TO
+XIC.TO
+QQC.TO
+SU.TO
